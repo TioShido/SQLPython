@@ -1,0 +1,13 @@
+markdown
+# Análisis de Inventarios y Ventas (Python + SQL)
+
+Proyecto práctico de análisis de datos enfocado en la conciliación de catálogos de productos y registros de ventas por sucursal, detección de anomalías y cálculo de ingresos.
+
+## Herramientas utilizadas
+* **Python (Pandas):** Limpieza de datos, unión de tablas (`merge`) y agrupación de métricas (`groupby`).
+* **SQL:** Consultas relacionales con `INNER JOIN`, `LEFT JOIN` y funciones de agregación.
+
+## Hallazgos clave del ejercicio
+* Uso de `LEFT JOIN` para identificar registros de ventas con claves de producto inexistentes en el catálogo maestro y detectar productos sin rotación.
+
+ 
